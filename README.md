@@ -1,8 +1,8 @@
-# Password Strength Meter
+# Password Entropy Crack Time
 
 This tool estimates a password's character-set entropy in bits and a rough offline crack time, scoring it from very weak to very strong. It runs only in your browser; the password is never transmitted, stored, or saved.
 
-**Live demo:** https://0xelitesystem.github.io/password-strength-meter/
+**Live demo:** https://0xelitesystem.github.io/password-entropy-crack-time/
 
 ## What it does
 
@@ -37,8 +37,8 @@ Pasting a password into a website to test it is exactly the habit attackers coun
 ## Run locally
 
 ```
-git clone https://github.com/0xelitesystem/password-strength-meter
-cd password-strength-meter
+git clone https://github.com/0xelitesystem/password-entropy-crack-time
+cd password-entropy-crack-time
 ```
 
 Then open `index.html` in any browser. Or serve the folder with `python -m http.server` and visit http://localhost:8000.
